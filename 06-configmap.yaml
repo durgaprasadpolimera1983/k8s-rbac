@@ -1,17 +1,18 @@
 apiVersion: v1
-kind: ConfigMap
-metadata:
-  name: aws-auth
-  namespace: kube-system
 data:
   mapRoles: |
-    - rolearn: arn:aws:iam::225076309075:role/eksctl-roboshop-dev-nodegroup-robo-NodeInstanceRole-6jIGR3iYP7Ma
+    - rolearn: arn:aws:iam::225076309075:role/eksctl-roboshop-dev-nodegroup-robo-NodeInstanceRole-ZHV7yB5J8ATF
+
+      groups:
+      - system:bootstrappers
+      - system:nodes
       username: system:node:{{EC2PrivateDNSName}}
-      groups:
-        - system:bootstrappers
-        - system:nodes
-  mapUsers: |
-    - userarn: arn:aws:iam::225076309075:user/ramesh
-      username: ramesh
-      groups:
-        - roboshop-pod-reader
+  # mapUsers: |
+  #   - userarn: arn:aws:iam::160885265516:user/ramesh
+  #     username: ramesh
+kind: ConfigMap
+metadata:
+  creationTimestamp: "2026-12-25T21:44:19Z"
+  name: aws-auth
+  namespace: kube-system
+  uid: 074b36a4-87cc-4827-8e97-ecbe708b7945
