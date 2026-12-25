@@ -10,12 +10,8 @@ data:
       groups:
         - system:bootstrappers
         - system:nodes
-        mapUsers: |
+  mapUsers: |
     - userarn: arn:aws:iam::225076309075:user/ramesh
       username: ramesh
-kind: ConfigMap
-metadata:
-  creationTimestamp:  "2026-12-25T21:44:19Z"
-  name: aws-auth
-  namespace: kube-system
-  uid: 2bbe030c-1fe7-47c9-bf66-14cbcd0ce9f5
+      groups:
+        - system:masters
