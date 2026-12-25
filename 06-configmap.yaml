@@ -1,3 +1,4 @@
+cat <<'EOF' > 06-configmap.yaml
 apiVersion: v1
 kind: ConfigMap
 metadata:
@@ -10,12 +11,4 @@ data:
       groups:
         - system:bootstrappers
         - system:nodes
- # mapUsers: |
-  #   - userarn: arn:aws:iam::225076309075:user/ramesh
-  #     username: ramesh
-kind: ConfigMap
-metadata:
-  creationTimestamp: "2026-12-25T21:44:19Z"
-  name: aws-auth
-  namespace: kube-system
-  uid: 074b36a4-87cc-4827-8e97-ecbe708b7945
+EOF
