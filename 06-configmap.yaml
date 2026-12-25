@@ -10,8 +10,8 @@ data:
       groups:
         - system:bootstrappers
         - system:nodes
-  mapUsers: |
-    - userarn: arn:aws:iam::225076309075:user/ramesh
-      username: ramesh
-      groups:
-        - system:masters
+  # mapUsers: |
+  #   - userarn: arn:aws:iam::225076309075:user/ramesh
+  #     username: ramesh
+  #     groups:
+  #       - system:masters
