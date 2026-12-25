@@ -1,4 +1,3 @@
-cat <<'EOF' > 06-configmap.yaml
 apiVersion: v1
 kind: ConfigMap
 metadata:
@@ -11,4 +10,3 @@ data:
       groups:
         - system:bootstrappers
         - system:nodes
-EOF
