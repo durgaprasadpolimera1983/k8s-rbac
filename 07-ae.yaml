@@ -19,3 +19,4 @@ accessConfig:
     - principalARN: arn:aws:iam::225076309075:user/ramesh
       type: STANDARD # optional Type
       kubernetesUsername: ramesh # groups can used to give permissions via RBAC
+      
